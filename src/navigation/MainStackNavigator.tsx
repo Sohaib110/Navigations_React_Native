@@ -8,9 +8,11 @@ const Stack = createStackNavigator();
 function MainStackNavigator() {
     return (
         <Stack.Navigator>
-            <Stack.Screen name="TomatoScreen" component={TomatoScreen} />
-            <Stack.Screen name="GoldScreen" component={GoldScreen} />
-            <Stack.Screen name="PurpleScreen" component={PurpleScreen} />
+            <Stack.Screen
+                options={{ headerShown: false }}
+                name="TomatoScreen" component={TomatoScreen} />
+            <Stack.Screen options={{ headerShown: false }} name="GoldScreen" component={GoldScreen} />
+            <Stack.Screen options={{ headerShown: false }} name="PurpleScreen" component={PurpleScreen} />
         </Stack.Navigator>
     )
 }

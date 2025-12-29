@@ -5,6 +5,7 @@ import TomatoScreen from './src/screens/TomatoScreen';
 import PurpleScreen from './src/screens/PurpleScreen';
 import MainStackNavigator from './src/navigation/MainStackNavigator';
 import { NavigationContainer } from '@react-navigation/native';
+import MyTabs from './src/navigation/BottomTabs';
 
 export default function App() {
   return (
@@ -12,7 +13,7 @@ export default function App() {
     // <TomatoScreen />
     // <PurpleScreen />
     <NavigationContainer>
-      <MainStackNavigator />
+      <MyTabs />
     </NavigationContainer>
 
 
